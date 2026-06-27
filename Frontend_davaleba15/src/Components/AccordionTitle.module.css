@@ -1,0 +1,23 @@
+.AccordionTitle {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 35px;
+}
+
+@media (max-width: 850px) {
+  .AccordionTitle {
+    text-align: center;
+  }
+}
+
+@media (max-height: 700px) {
+  .AccordionTitle {
+    margin-bottom: 5px;
+  }
+}
+
+@media (max-height: 570px) {
+  .AccordionTitle {
+    font-size: 20px;
+  }
+}

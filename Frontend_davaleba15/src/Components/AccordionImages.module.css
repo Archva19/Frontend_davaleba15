@@ -1,0 +1,86 @@
+.AccordionImagesContainer {
+  position: relative;
+  width: 50%;
+}
+
+.AccordionImgClippingContainer {
+  overflow: hidden;
+}
+
+.AccordionImg {
+  position: absolute;
+  top: 70px;
+}
+
+.AccordionImg2 {
+  position: absolute;
+  top: 220px;
+  left: -78px;
+  width: 160px;
+}
+
+.AccordionImg3,
+.AccordionImg4 {
+  position: absolute;
+  z-index: -1;
+}
+
+.AccordionImg5 {
+  position: absolute;
+  left: 0;
+  bottom: -60px;
+}
+
+.AccordionImgResp {
+  display: none;
+}
+
+.AccordionImgShadowResp {
+  display: none;
+}
+
+@media (max-width: 850px) {
+  .AccordionImg,
+  .AccordionImg2,
+  .AccordionImg3,
+  .AccordionImg4,
+  .AccordionImg5 {
+    display: none;
+  }
+  .AccordionImagesContainer {
+    width: auto;
+  }
+
+  .AccordionImagesContainer {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: -110px;
+  }
+
+  .AccordionImgResp {
+    display: inline-block;
+    position: absolute;
+    margin: 0 auto;
+    margin-right: 30px;
+    top: 0;
+  }
+
+  .AccordionImgShadowResp {
+    display: inline-block;
+    margin-top: 120px;
+  }
+}
+
+@media (max-height: 500px) {
+  .AccordionImg {
+    top: 10px;
+  }
+
+  .AccordionImg2 {
+    top: 160px;
+  }
+}

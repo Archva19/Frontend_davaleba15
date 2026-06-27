@@ -1,0 +1,101 @@
+.AccordionBoxItem {
+  margin-bottom: 16px;
+  min-width: 279px;
+  display: flex;
+  flex-direction: column;
+}
+
+.boxItemTop {
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.boxItemTopOpened {
+  margin-bottom: 11px;
+}
+
+.question {
+  font-size: 14px;
+  font-weight: 400;
+  color: #4b4c5f;
+  cursor: pointer;
+}
+
+.question:hover {
+  color: #f47b56;
+}
+
+.questionOpened {
+  font-weight: 700;
+  color: #1e1f36;
+}
+
+.ArrowQuestion {
+  cursor: pointer;
+}
+
+.ArrowQuestionOpened {
+  rotate: 180deg;
+}
+
+.answer {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #787887;
+}
+
+.questionRectangle {
+  width: 100%;
+}
+
+.questionOpenedRectangle {
+  margin-top: 16px;
+}
+
+@media (max-width: 850px) {
+  .AccordionBoxItem {
+    margin-bottom: 17px;
+  }
+  .question {
+    font-size: 13px;
+  }
+}
+
+@media (max-height: 750px) {
+  .AccordionBoxItem {
+    margin-bottom: 15px;
+  }
+  .boxItemTop {
+    margin-bottom: 15px;
+  }
+  .questionOpenedRectangle {
+    margin-top: 15px;
+  }
+}
+
+@media (max-height: 570px) {
+  .AccordionBoxItem {
+    margin-bottom: 8px;
+  }
+  .boxItemTop {
+    margin-bottom: 8px;
+  }
+  .questionOpenedRectangle {
+    margin-top: 8px;
+  }
+}
+
+@media (max-height: 520px) {
+  .AccordionBoxItem {
+    margin-bottom: 4px;
+  }
+  .boxItemTop {
+    margin-bottom: 4px;
+  }
+  .questionOpenedRectangle {
+    margin-top: 4px;
+  }
+}
